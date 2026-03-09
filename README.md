@@ -1,4 +1,4 @@
-**Sentiment Analysis on Product Reviews**
+<img width="1321" height="492" alt="image" src="https://github.com/user-attachments/assets/bee5265a-a687-4a60-a8e7-930b02f1beee" />**Sentiment Analysis on Product Reviews**
 
 This project performs sentiment analysis on product reviews using the Naive Bayes algorithm.
 
